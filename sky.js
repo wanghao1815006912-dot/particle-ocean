@@ -63,7 +63,7 @@ export function createSky(ctx, width, horizon, radius, scale) {
       [0, '#ffffc5'], [0.64, '#ffcf69cc'], [0.74, '#ffad4038'], [1, '#ffa34500']
     ])
     const sun = ctx.createLinearGradient(x, y - radius, x, y + radius)
-    sun.addColorStop(0, '#fffde2')
+    sun.addColorStop(0, '#a8f4ff')
     sun.addColorStop(0.37, '#ffe8a1')
     sun.addColorStop(0.74, '#ff994e')
     sun.addColorStop(1, '#ff543a')
